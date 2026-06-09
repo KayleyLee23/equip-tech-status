@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #f5f3ff, #e9d5ff);
+  color: #2e1065;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b21a8;
+  margin-bottom: 30px;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  margin-top: 40px;
+  padding: 25px;
+  background-color: #ffffffcc;
+  border-radius: 12px;
+  display: inline-block;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.room {
+  margin-top: 60px;
+}
+
+.computer {
+  width: 150px;
+  height: 100px;
+  background-color: #c4b5fd;
+  border-radius: 10px;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.computer:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.label {
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  color: #4c1d95;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.computer:hover .label {
+  opacity: 1;
+}
