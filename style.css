@@ -80,3 +80,37 @@ h1 {
 .computer:hover .label {
   opacity: 1;
 }
+
+.tech-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.tech-card {
+    background: rgba(255,255,255,0.85);
+    width: 280px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.tech-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.location {
+    font-size: 22px;
+    color: #5b21b6;
+    margin-bottom: 10px;
+}
+
+.timestamp {
+    color: #666;
+    font-size: 14px;
+}
